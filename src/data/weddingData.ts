@@ -144,7 +144,7 @@ export const TAHUKO_VERSE = {
     'સૌથી વિશેષ આપના આશીર્વાદ મળશે, હરખના તેડા ને હૈયાની પ્રીત,',
     'મારા માસીના લગ્નમાં જરૂર ને જરૂર થી આવજો ....',
   ],
-  author: '— દિવ્યાંશીબા',
+  author: '— રિવ્યાંશીબા',
 };
 
 export const FAMILY_DIRECTORY: FamilyCategory[] = [
