@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ivory: #FDF8F0;
+  --color-ivory-deep: #F6ECDC;
+  --color-maroon: #7A1C1C;
+  --color-maroon-dark: #571212;
+  --color-gold: #C59B27;
+  --color-gold-light: #E6CB78;
+  --color-gold-dark: #9B7716;
+  --color-charcoal: #2B1E1A;
+  --font-serif-gu: "Noto Serif Gujarati", Georgia, serif;
+  --font-sans-gu: "Noto Sans Gujarati", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans-gu);
+    background-color: #FDF8F0;
+    color: #2B1E1A;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-royal {
+    font-family: var(--font-serif-gu);
+  }
+}
+
+/* Subtle traditional Bandhani dot-diamond watermark background */
+.bandhani-bg {
+  background-color: #FDF8F0;
+  background-image:
+    radial-gradient(circle at 24px 24px, rgba(197, 155, 39, 0.12) 1.6px, transparent 1.8px),
+    radial-gradient(circle at 48px 48px, rgba(122, 28, 28, 0.07) 1.4px, transparent 1.6px),
+    radial-gradient(circle at 24px 48px, rgba(197, 155, 39, 0.065) 1px, transparent 1.2px),
+    radial-gradient(circle at 48px 24px, rgba(197, 155, 39, 0.065) 1px, transparent 1.2px);
+  background-size: 48px 48px;
+}
+
+/* Royal parchment card surface with warm layered border */
+.royal-card {
+  background: linear-gradient(165deg, rgba(255, 253, 249, 0.97) 0%, rgba(250, 240, 222, 0.95) 100%);
+  box-shadow:
+    0 14px 36px -12px rgba(91, 18, 18, 0.16),
+    0 3px 12px -2px rgba(197, 155, 39, 0.2),
+    inset 0 0 0 1px rgba(197, 155, 39, 0.45);
+}
+
+/* GPU-composited slow Mandala rotation */
+@keyframes mandalaSpin {
+  from {
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  to {
+    transform: translate3d(0, 0, 0) rotate(360deg);
+  }
+}
+
+.animate-mandala-slow {
+  animation: mandalaSpin 95s linear infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+/* GPU-composited gentle floating petals */
+@keyframes petalDrift {
+  0% {
+    transform: translate3d(0, -12vh, 0) rotate(0deg) scale(0.92);
+    opacity: 0;
+  }
+  12% {
+    opacity: 0.72;
+  }
+  50% {
+    transform: translate3d(28px, 48vh, 0) rotate(175deg) scale(1);
+    opacity: 0.65;
+  }
+  88% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate3d(-16px, 112vh, 0) rotate(350deg) scale(0.9);
+    opacity: 0;
+  }
+}
+
+.petal-fall {
+  animation-name: petalDrift;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform, opacity;
+  backface-visibility: hidden;
+}
+
+/* Subtle GPU shimmer sweep across highlight pills */
+@keyframes goldSweep {
+  0% {
+    transform: translate3d(-120%, 0, 0) skewX(-20deg);
+  }
+  45%, 100% {
+    transform: translate3d(240%, 0, 0) skewX(-20deg);
+  }
+}
+
+.animate-gold-sweep {
+  animation: goldSweep 5.5s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  will-change: transform;
+}
+
+/* Subtle Toran tassel sway */
+@keyframes toranSway {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-1.6deg);
+  }
+  50% {
+    transform: translate3d(0, 0, 0) rotate(1.6deg);
+  }
+}
+
+.toran-tassel {
+  transform-origin: 50% 18px;
+  animation: toranSway 4.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+/* Hide horizontal scrollbar on compact nav */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-mandala-slow,
+  .petal-fall,
+  .animate-gold-sweep,
+  .toran-tassel {
+    animation: none !important;
+  }
+}
+
+/* Custom subtle gold scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #F6ECDC;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #C59B27, #7A1C1C);
+  border-radius: 9999px;
+}
