@@ -22,11 +22,6 @@ export interface PhoneContact {
   telHref: string;
 }
 
-export interface BusinessFirm {
-  name: string;
-  city: string;
-}
-
 const GUJARATI_DIGITS = ['૦', '૧', '૨', '૩', '૪', '૫', '૬', '૭', '૮', '૯'];
 
 /** Converts ASCII digits in a number or string into Gujarati numerals. */
@@ -56,10 +51,8 @@ export const SACRED_VERSE_LINES: string[] = [
 
 export const COUPLE_INFO = {
   brideName: 'ચિ. શિવાનીબા',
-  brideDegree: '(M.Sc, MLT)',
   connector: 'સંગે',
   groomName: 'ચિ. કરણસિંહ',
-  groomDegree: '(ITI)',
   weddingDateHighlight: 'શુક્રવાર, તા. ૨૯/૦૧/૨૦૨૭',
   countdownCaption: '૨૯ જાન્યુઆરી ૨૦૨૭, સવારે ૯:૦૦ કલાકે',
 };
@@ -71,12 +64,12 @@ export const FORMAL_INVITATION = {
   brideLinePrefix: 'પાલિતાણા નિવાસી ',
   brideParents: 'અ.સૌ. પારૂલબા તથા શ્રી રાજસિંહ માધુભાઈ બારડ',
   brideLineSuffix: 'ની સુપુત્રી',
-  brideFullTitle: 'ચિ. શિવાનીબા (M.Sc, MLT)',
+  brideFullTitle: 'ચિ. શિવાનીબા',
   marriageBridge: 'ના શુભ લગ્ન',
   groomLinePrefix: 'નવાગામ (બડેલી) નિવાસી ',
   groomParents: 'અ.સૌ. રમાબેન તથા શ્રી રમેશભાઈ રણછોડભાઈ રાઠોડ',
   groomLineSuffix: 'ના સુપુત્ર',
-  groomFullTitle: 'ચિ. કરણસિંહ (ITI)',
+  groomFullTitle: 'ચિ. કરણસિંહ',
   datePreText: 'સાથે ',
   dateBoldText: 'સંવત ૨૦૮૩ ના પોષ વદ ૮ ને શુક્રવાર તા. ૨૯/૦૧/૨૦૨૭',
   datePostText: ' ના શુભ દિને નિરધાર્યા છે.',
@@ -244,9 +237,9 @@ export const VENUE_AND_CONTACT = {
   contactsLabel: 'સંપર્ક નંબર',
   phones: [
     {
-      gujaratiDisplay: '૮૦૦૦૧૬૨૬૯૯',
-      rawDigits: '8000162699',
-      telHref: 'tel:+918000162699',
+      gujaratiDisplay: '૮૦૦૦૭૬૨૬૯૯',
+      rawDigits: '8000762699',
+      telHref: 'tel:+918000762699',
     },
     {
       gujaratiDisplay: '૯૩૨૭૮૩૪૨૮૨',
@@ -259,11 +252,6 @@ export const VENUE_AND_CONTACT = {
       telHref: 'tel:+919324331317',
     },
   ] as PhoneContact[],
-  firmTitle: '॥ ફર્મ ॥',
-  firms: [
-    { name: '"સુર્યરાજ પાન પાર્લર"', city: 'પાલિતાણા' },
-    { name: '"કાઠિયાવાડી પાન પાર્લર"', city: 'અમદાવાદ' },
-  ] as BusinessFirm[],
 };
 
 export const FOOTER_CONTENT = {

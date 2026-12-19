@@ -99,14 +99,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ hasEntered }) => {
 
         {/* Bride & Groom Grand Calligraphy Title */}
         <motion.div {...entrance(0.62)} className="space-y-4 sm:space-y-5 py-2">
-          <div>
-            <h1 className="font-royal text-4xl sm:text-6xl md:text-7xl font-bold text-[#7A1C1C] tracking-tight drop-shadow-[0_2px_10px_rgba(122,28,28,0.12)]">
-              {COUPLE_INFO.brideName}
-            </h1>
-            <p className="mt-1.5 text-sm sm:text-base font-medium text-[#2B1E1A]/80 italic">
-              {COUPLE_INFO.brideDegree}
-            </p>
-          </div>
+          <h1 className="font-royal text-4xl sm:text-6xl md:text-7xl font-bold text-[#7A1C1C] tracking-tight drop-shadow-[0_2px_10px_rgba(122,28,28,0.12)]">
+            {COUPLE_INFO.brideName}
+          </h1>
 
           <div className="flex items-center justify-center gap-4 py-1">
             <span className="h-[1px] w-16 sm:w-28 bg-gradient-to-r from-transparent to-[#C59B27]" />
@@ -116,14 +111,9 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ hasEntered }) => {
             <span className="h-[1px] w-16 sm:w-28 bg-gradient-to-l from-transparent to-[#C59B27]" />
           </div>
 
-          <div>
-            <h2 className="font-royal text-4xl sm:text-6xl md:text-7xl font-bold text-[#7A1C1C] tracking-tight drop-shadow-[0_2px_10px_rgba(122,28,28,0.12)]">
-              {COUPLE_INFO.groomName}
-            </h2>
-            <p className="mt-1.5 text-sm sm:text-base font-medium text-[#2B1E1A]/80 italic">
-              {COUPLE_INFO.groomDegree}
-            </p>
-          </div>
+          <h2 className="font-royal text-4xl sm:text-6xl md:text-7xl font-bold text-[#7A1C1C] tracking-tight drop-shadow-[0_2px_10px_rgba(122,28,28,0.12)]">
+            {COUPLE_INFO.groomName}
+          </h2>
         </motion.div>
 
         {/* Wedding Date Highlight Pill with GPU gold shimmer */}

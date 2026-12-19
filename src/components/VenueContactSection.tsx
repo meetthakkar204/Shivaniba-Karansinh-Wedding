@@ -1,13 +1,11 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import {
-  Building2,
   Crown,
   ExternalLink,
   MapPin,
   Phone,
   PhoneCall,
-  Store,
 } from 'lucide-react';
 import { FOOTER_CONTENT, VENUE_AND_CONTACT } from '../data/weddingData';
 
@@ -83,8 +81,8 @@ export const VenueContactSection: React.FC = () => {
               </div>
             </div>
 
-            {/* Right Column: Clickable Phone Lines & Firms */}
-            <div className="md:pl-10 space-y-7">
+            {/* Right Column: Clickable Phone Lines */}
+            <div className="md:pl-10">
               <div>
                 <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#8C5B12] mb-3">
                   <Phone className="w-4 h-4 text-[#7A1C1C]" />
@@ -115,32 +113,6 @@ export const VenueContactSection: React.FC = () => {
                         <span>કૉલ કરો</span>
                       </span>
                     </motion.a>
-                  ))}
-                </div>
-              </div>
-
-              <div className="h-[1px] w-24 bg-[#C59B27]/55" />
-
-              {/* Business Firms (॥ ફર્મ ॥) */}
-              <div>
-                <div className="inline-flex items-center gap-2 text-sm sm:text-base font-royal font-bold text-[#7A1C1C] mb-3">
-                  <Building2 className="w-4 h-4 text-[#C59B27]" />
-                  <span>{VENUE_AND_CONTACT.firmTitle}</span>
-                </div>
-
-                <div className="space-y-3">
-                  {VENUE_AND_CONTACT.firms.map((firm) => (
-                    <div key={firm.name} className="flex items-start gap-2.5">
-                      <Store className="w-4 h-4 text-[#C59B27] shrink-0 mt-1" />
-                      <div>
-                        <span className="font-royal font-bold text-base sm:text-lg text-[#7A1C1C]">
-                          {firm.name}
-                        </span>
-                        <span className="text-sm sm:text-base font-medium text-[#2B1E1A]/85 ml-2">
-                          — {firm.city}
-                        </span>
-                      </div>
-                    </div>
                   ))}
                 </div>
               </div>
